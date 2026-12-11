@@ -3,7 +3,8 @@
 ![maton — Building for my community.](docs/images/profile-header.svg)
 
 身近な「ちょっと不便」を、コードで使いやすく。  
-[TCU-CTRL](https://github.com/TCU-CTRL) で、部の活動を支える Discord Bot を作っています。
+[TCU-CTRL](https://github.com/TCU-CTRL) で、部の活動を支える Discord Bot を作っています。  
+現在は長期インターンにも参加しています。
 
 [X][x] · [読書メーター][books] · [Gitty][gitty]
 
@@ -42,10 +43,11 @@ Web・アプリ開発から、自動化やインフラまで。
 | App | Swift / Flutter |
 | Backend | Python / PHP / Laravel / Ruby / Rails |
 | Infrastructure | Cloudflare Workers / Docker / AWS |
+| AI coding tools | Claude Code / Codex |
 
 ## Activity
 
-![maton369 の GitHub コントリビューションを立体的に表示したグラフ](profile-3d-contrib/profile-night-green.svg)
+![maton369 の GitHub コントリビューションを四季の配色で立体的に表示したグラフ](profile-3d-contrib/profile-season-animate.svg)
 
 [x]: https://x.com/maton_Bridge
 [books]: https://bookmeter.com/users/1511026
