@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Chusen-Anna: start, join, draw, repeat</title>
+  <desc id="desc">Workflow diagram, not a screenshot. Start a session, opt in with a button, and draw speakers without repeats.</desc>
+  <rect x="1" y="1" width="1198" height="258" rx="20" fill="#122622" stroke="#34554b"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="36" y="38" fill="#a5f3ce" font-size="13" letter-spacing="3">CHUSEN-ANNA / HOW IT WORKS</text>
+    <g fill="#1b332c" stroke="#3c5d50">
+      <rect x="36" y="62" width="340" height="126" rx="12"/>
+      <rect x="430" y="62" width="340" height="126" rx="12"/>
+      <rect x="824" y="62" width="340" height="126" rx="12"/>
+    </g>
+    <g fill="#a5f3ce" font-size="13" letter-spacing="2">
+      <text x="60" y="91">01 / START</text>
+      <text x="454" y="91">02 / JOIN</text>
+      <text x="848" y="91">03 / DRAW</text>
+    </g>
+    <g fill="#f0f5ef" font-size="24" font-weight="700">
+      <text x="60" y="127">Open a session</text>
+      <text x="454" y="127">Opt in with a button</text>
+      <text x="848" y="127">Pick the next speaker</text>
+    </g>
+    <g fill="#b3c9bf" font-size="16">
+      <text x="60" y="162" font-family="monospace">/tyusen_start</text>
+      <text x="454" y="162">Join or cancel at your own pace</text>
+      <text x="848" y="162" font-family="monospace">/tyusen_pick</text>
+    </g>
+    <text x="600" y="231" text-anchor="middle" fill="#c0d6ca" font-size="16">Repeat the draw. Previously selected members are excluded.</text>
+  </g>
+  <g fill="none" stroke="#a5f3ce" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M389 125h27m-7-7 7 7-7 7"/>
+    <path d="M783 125h27m-7-7 7 7-7 7"/>
+  </g>
+</svg>

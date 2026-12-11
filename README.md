@@ -1,105 +1,52 @@
-# 🚀 maton's Portfolio
+# Hi, I'm maton
 
-こんにちは、***maton*** です。毎日楽しくエンジニアライフやってます。
+![maton — Building for my community.](docs/images/profile-header.svg)
 
----
+身近な「ちょっと不便」を、コードで使いやすく。  
+[TCU-CTRL](https://github.com/TCU-CTRL) で、部の活動を支える Discord Bot を作っています。
 
-![](./profile-3d-contrib/profile-season-animate.svg)
+[X][x] · [読書メーター][books] · [Gitty][gitty]
 
-## 🐍 A Snake That Eats My Contribution Grass
+## Featured project
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/obregonia1/obregonia1/master/img/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/obregonia1/obregonia1/master/img/snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/obregonia1/obregonia1/master/img/snake.svg">
-</picture>
+### 抽選アンナちゃん / Chusen-Anna
 
-## 🌐 SNS & Contact
+**「次、誰が発表する？」を、ボタンひとつの参加表明から。**
 
-[![X](https://img.shields.io/badge/X-1DA1F2?logo=x&logoColor=white)](https://x.com/maton_Bridge)
+LT や進捗報告の発表者・順番を決める Discord Bot。  
+発表できる人が自分で参加表明し、部のマスコット「アンナちゃん」がその中から抽選します。
 
-[読書メーター](https://bookmeter.com/users/1511026)
+![抽選アンナちゃんの操作フロー：セッション開始、ボタンで参加表明、重複なしで抽選。選出済みの人を除いて次の抽選へ進みます。](docs/images/chusen-anna-flow.svg)
 
-[Gitty](https://gitty-code.com/user/maton369)
+| 使う人のために | できること |
+| :--- | :--- |
+| 自分のタイミングで参加 | ボタンで参加・取り消し。途中参加にも対応 |
+| 順番をスムーズに決定 | 複数人の抽選と、選出済みメンバーを除く連続抽選 |
+| 先に発表したい人にも対応 | 「早めに発表する」ボタンで立候補 |
+| 発表中も時間がわかる | 発表時間の指定と、終了予定の相対時刻表示 |
 
----
+TypeScript · Cloudflare Workers · Workers KV · Discord Interactions · Vitest
 
-## 🧠 Skills
+常駐プロセスを持たず、Discord の HTTP Interactions を Workers で処理する構成です。
+抽選ルールを純粋関数として分離し、コマンドやボタンの処理とは独立してテストできるようにしています。
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?theme=dark&perline=9&i=html,css,js,ts,react,next,swift,flutter,php,laravel,ruby,rails,figma,python,flask,pytorch,rust,go,docker,kubernetes,aws,vscode" />
-</div>
+[ソースコードを見る →](https://github.com/TCU-CTRL/Chusen-Anna) · [使い方・設計を読む →](https://github.com/TCU-CTRL/Chusen-Anna#使い方)
 
----
+## Toolbox
 
-## 🛠️ Projects
+Web・アプリ開発から、自動化やインフラまで。
 
-### 🎯 HackFlow -博路‐
+| 領域 | 技術 |
+| :--- | :--- |
+| Web | TypeScript / JavaScript / React / Next.js |
+| App | Swift / Flutter |
+| Backend | Python / PHP / Laravel / Ruby / Rails |
+| Infrastructure | Cloudflare Workers / Docker / AWS |
 
-> ハッカソンでの「開発の過程」にフォーカスした、共有プラットフォーム。
+## Activity
 
-🔹 プロジェクト登録と可視化  
-🔹 チームメンバー管理 & フィードバック機能  
-🔹 完成物ではなく「プロセス」に価値を
+![maton369 の GitHub コントリビューションを立体的に表示したグラフ](profile-3d-contrib/profile-night-green.svg)
 
-🔗 [本番環境](https://hack-flow-c486eda020a0.herokuapp.com)  
-📂 [GitHub Repo](https://github.com/maton369/HackFlow)
-
----
-
-### 💡 EmoLog
-
-> 「感情ログ」に注目したジャーナリング・アプリ。ハッカソンプロジェクト。
-
-📂 [GitHub Repo](https://github.com/Tech-Education-CAMP-Hackathon/EmoLog)
-
----
-
-### リマインドBot
-
-> 毎週の部の活動の告知を手作業だったのをBotで自動化し部員の作業の負担を軽減しました
-
-[CTRL_Schedule_Bot](https://github.com/TCU-CTRL/CTRL_Schedule_Bot)
-
----
-
-## 🪟Intern
-
->[プライム上場/Tech企業【JavaScript×AI挑戦！0→1のWebアプリ開発／就業型3weeks有償インターン】顔画像判定APIを活用した新規サービス開発](https://talent.supporterz.jp/events/a5dc5b9d-20d1-410d-8bfb-9da72dd377b9/)
->
->[Works Human Intelligence インターン2025 開発課題](https://github.com/c0b231008b/WHI-intern-2025)
->
-> [ログラス5daysインターンシップ｜27卒 エンジニア職【本選考直結】](https://loglass.notion.site/5days-27-1b2da7df897980249953c90923c37bce)
->
-> [【27卒｜エンジニア職】※2週間 就業型インターンシップ※ KADOKAWAグループにて運営するサービスの開発を一緒に手掛けませんか？](https://talent.supporterz.jp/events/3e79d8a4-eaa7-4f42-a625-c2ed31ab7cef/)
->
->[バイブコーディングで最高の生産性を実現するサマーインターン！エンジニア募集](https://herp.careers/v1/monox/A2dpZ2cq5sC3)
-
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maton369&theme=gruvbox" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=maton369&theme=gruvbox" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=maton369&theme=gruvbox" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=maton369&theme=gruvbox" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=maton369&theme=gruvbox&utcOffset=9" />
-</div>
-
----
-
-## 📊 Languages Used
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maton369&layout=compact&theme=gruvbox" />
-</div>
-
----
-
-## 🏅 Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=maton369&theme=gruvbox" />
-</div>
-
----
-
+[x]: https://x.com/maton_Bridge
+[books]: https://bookmeter.com/users/1511026
+[gitty]: https://gitty-code.com/user/maton369
